@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root{
+   --Blue-100: hsl(225, 100%, 94%);
+   --Blue-700: hsl(245, 75%, 52%);
+   --Blue-50: hsl(225, 100%, 98%);
+   --Gray-600: hsl(224, 23%, 55%);
+   --Blue-950: hsl(223, 47%, 23%);
+   --Blue-claro: hsla(229, 78%, 85%, 0.095);
+   --Blue-shadow: hsla(245, 75%, 52%, 0.726);
+}
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+ body{
+   background-image: url(./images/pattern-background-mobile.svg);
+   background-repeat: no-repeat; 
+   background-size: cover; 
+   background-position: center;
+   font-size: 16px; 
+   font-family: "Red Hat Display", sans-serif;
+   background-color: var(--Blue-100);
+ }
+ .main-card{
+   width: 328px;
+   height: 570px;
+   background-color: var(--Blue-50);
+   margin: 72px auto;
+   border-radius: 14px;
+   overflow: hidden;
+   margin-bottom: 36px;
+ }
+ .image{
+  background-image: url(./images/illustration-hero.svg);
+  background-size: cover;
+  height: 160px;
+  margin-bottom: 22px;
+   
+ }
+ .title{
+   font-size: 1.2em;
+   font-weight: 900;
+   color: var(--Blue-950);
+   text-align: center;
+   margin-bottom: 20px;
+ }
+ .description{
+  text-align: center;
+  color: var(--Gray-600);
+  font-weight: 700;
+  padding: 0 28px;
+  font-size: 1em;
+ }
+ .content-plan{
+  background-color: var(--Blue-claro);
+  width: 277px;
+  height: 79px;
+  display: flex;
+  justify-content: space-around;
+  margin: 20px auto;
+  border-radius: 8px;
+  align-items: center;
+ }
+ .annual{
+  color: var(--Blue-950);
+  font-weight: 900;
+  font-size: .8em;
+ }
+ .money{
+  color: var(--Gray-600);
+  font-weight: 500;
+  font-size: .8em;
+ }
+ .selection{
+  color: var(--Blue-700);
+  font-weight: 900;
+  font-size: .8em;
+  padding-left: 10px;
+ }
+ .selection:hover{
+  text-decoration: none;
+ }
+ .container-icon{
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+ }
+ .icon{
+   width: 100%;
+   
+ }
+ button{
+  width: 277px;
+  height: 50px;
+  background-color: var(--Blue-700);
+  color: var(--Blue-50);
+  font-weight: 900;
+  border: none;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 40px;
+  box-shadow: 1px 8px 20px var(--Blue-700);
+  
+ }
+ button:hover{
+  cursor: pointer;
+  background-color: var(--Blue-shadow);
+ }
+ .cancel{
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  color: var(--Blue-700);
+  font-weight: 900;
+  font-size: .8em;
+  
+ }
+ .cancel:hover{
+  color:var(--Blue-950);
+ }
+
+.attribution { 
+    font-size: 11px; text-align: center;
+ }
+.attribution a { 
+    color: hsl(228, 45%, 44%);
+}
+
+/*Desktop*/
+@media(min-width: 900px){
+  body{
+    background-image: url(./images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+  }
+  .main-card{
+    width: 453px;
+    height: 697px;
+  }
+  .image{
+   height: 221px;
+   margin-bottom: 53px;
+     
+ }
+  .title{
+   font-size: 1.8em;
+   font-weight: 900;
+   color: var(--Blue-950);
+   text-align: center;
+   margin-bottom: 18px;
+   
+ }
+ .description{
+  padding: 0 40px;
+  font-size: 1em;
+ }
+ .content-plan{
+  background-color: var(--Blue-claro);
+  width: 353px;
+  height: 98px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-around;
+  margin: 28px auto;
+  align-items: center;
+  margin-bottom: 32px;
+ }
+ .annual{
+  font-size: 1em;
+ }
+ .money{
+  font-size: 1em;
+ }
+ .selection{
+  font-size: 1em;
+  padding-left: 12px;
+ }
+  button{
+  width: 353px;
+  height: 51px;
+  display: block;
+  font-size: .9em;
+  margin-bottom: 40px;
+  box-shadow: 1px 8px 20px var(--Blue-700);
+  
+ }
+ .cancel{
+  font-size: .9em;
+
+
+}
+  
